@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego de búsqueda en el DOM</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      font-size: 20px;
+      margin: 8px 0;
+      transition: color 0.3s ease;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Juego de búsqueda en el DOM</h1>
+
+  <ul>
+    <li class="destacado">Ana</li>
+    <li>Pedro</li>
+    <li class="destacado">Lucía</li>
+    <li>Marcos</li>
+    <li class="destacado">Elena</li>
+  </ul>
+
+  <button id="btnResaltar">Resaltar destacados</button>
+
+  <script src="script/script.js"></script>
+</body>
+</html>
