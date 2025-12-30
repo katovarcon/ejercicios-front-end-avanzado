@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mi Blog Creativo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Mi Blog Creativo</h1>
+<p class="subtitle">Un espacio para ideas, historias y creatividad 💜</p>
+
+<div class="container">
+
+  <!-- FORMULARIO -->
+  <div class="form-box">
+    <h2>Nuevo Post</h2>
+
+    <form id="create-post-form">
+      <input id="new-title" placeholder="Título del post" required>
+      <textarea id="new-body" placeholder="Escribe algo bonito..." required></textarea>
+      <button type="submit">Publicar</button>
+    </form>
+
+    <p id="post-status" class="status-message"></p>
+  </div>
+
+  <!-- CONTROLES -->
+  <div class="controls">
+    <button id="load-posts-btn">Cargar posts</button>
+    <p id="get-status" class="status-message"></p>
+  </div>
+
+  <!-- POSTS -->
+  <ul id="posts-container"></ul>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
+

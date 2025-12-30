@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Mi Aplicación Web</title>
+
+  <!-- Bulma -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bulma@1.0.0/css/bulma.min.css"
+  />
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles/index.css" />
+</head>
+
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header>
+    <nav class="navbar is-primary is-fixed-top" role="navigation" aria-label="main navigation">
+      <div class="navbar-brand">
+        <a class="navbar-item" href="index.html">
+          <i class="fas fa-home has-text-white"></i>
+          <span class="has-text-white ml-2"><strong>Mi App</strong></span>
+        </a>
+
+        <button
+          class="navbar-burger"
+          aria-label="menu"
+          aria-expanded="false"
+          data-target="navbarBasicExample"
+        >
+          <span class="has-text-white"></span>
+          <span class="has-text-white"></span>
+          <span class="has-text-white"></span>
+        </button>
+      </div>
+
+      <div id="navbarBasicExample" class="navbar-menu">
+        <div class="navbar-start">
+          <a class="navbar-item has-text-white" href="#info-section">Información</a>
+          <a class="navbar-item has-text-white" href="#features-section" id="login-link-nav">
+            Características
+          </a>
+        </div>
+
+        <div class="navbar-end">
+          <div class="navbar-item">
+            <div class="buttons">
+              <a
+                class="button is-light"
+                href="pages/login/index.html"
+                id="login-button"
+              >
+                Iniciar Sesión
+              </a>
+
+              <button
+                class="button is-danger is-light is-hidden"
+                id="logout-button"
+                onclick="handleLogout(event)"
+              >
+                Cerrar Sesión
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <main>
+
+    <section class="hero hero-gradient is-medium">
+      <div class="hero-body">
+        <div class="container has-text-centered">
+          <h1 class="title is-1 has-text-white">
+            <i class="fas fa-rocket"></i> Bienvenido
+          </h1>
+
+          <p class="subtitle is-4 has-text-white">
+            Aprende desarrollo web de forma práctica y divertida
+          </p>
+
+          <a class="button is-large is-light" href="pages/login/index.html">
+            Empezar ahora
+            <span class="icon">
+              <i class="fas fa-arrow-right"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Features ===== -->
+    <section class="section" id="features-section">
+      <div class="container">
+        <h2 class="title is-2 has-text-centered mb-6">Características</h2>
+
+        <div class="columns">
+          <div class="column is-one-third">
+            <article class="card card-hover">
+              <div class="card-content has-text-centered">
+                <i class="fas fa-user-shield fa-3x has-text-primary mb-4"></i>
+                <p class="title is-4">Seguro</p>
+                <p class="subtitle is-6">Autenticación usando localStorage</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="column is-one-third">
+            <article class="card card-hover">
+              <div class="card-content has-text-centered">
+                <i class="fas fa-mobile-alt fa-3x has-text-info mb-4"></i>
+                <p class="title is-4">Responsive</p>
+                <p class="subtitle is-6">Diseño adaptable a todos los dispositivos</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="column is-one-third">
+            <article class="card card-hover">
+              <div class="card-content has-text-centered">
+                <i class="fas fa-graduation-cap fa-3x has-text-success mb-4"></i>
+                <p class="title is-4">Educativo</p>
+                <p class="subtitle is-6">Perfecto para aprender desarrollo web</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Info ===== -->
+    <section class="section" id="info-section">
+      <div class="container">
+        <div class="columns is-vcentered">
+
+          <div class="column is-half">
+            <h2 class="title is-3">Sobre este proyecto</h2>
+
+            <p class="subtitle is-5 has-text-grey">
+              Proyecto educativo para aprender desarrollo web moderno.
+            </p>
+
+            <p>
+              Utiliza HTML5, Bulma y JavaScript. El sistema de login simula una base de datos usando localStorage.
+            </p>
+
+            <div class="tags mt-4">
+              <span class="tag is-primary">HTML5</span>
+              <span class="tag is-info">Bulma</span>
+              <span class="tag is-success">JavaScript</span>
+              <span class="tag is-warning">localStorage</span>
+            </div>
+          </div>
+
+          <div class="column is-half has-text-centered">
+            <i class="fas fa-code fa-5x has-text-primary"></i>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="content has-text-centered">
+      <p><strong>Mi Aplicación Web</strong> — Proyecto educativo</p>
+      <p><small>Desarrollado por estudiantes en formación</small></p>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>

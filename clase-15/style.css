@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(120deg, #fbc2eb, #a6c1ee);
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px;
+}
+
+h1 {
+  text-align: center;
+  color: #5b2c6f;
+  font-size: 2.8em;
+}
+
+.subtitle {
+  text-align: center;
+  color: #7d3c98;
+  margin-bottom: 30px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,.15);
+}
+
+.form-box {
+  background: #fdf2f8;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  margin: 10px 0;
+  background: #f5eef8;
+}
+
+button {
+  background: linear-gradient(45deg, #d980fa, #f8a5c2);
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: .85;
+}
+
+.post-item {
+  background: #fef6ff;
+  border-left: 6px solid #d980fa;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn-action {
+  padding: 6px 15px;
+  border-radius: 20px;
+  color: white;
+}
+
+.btn-edit {
+  background: #bb8fce;
+}
+
+.btn-delete {
+  background: #f1948a;
+}
+
+/* MENSAJES */
+.status-message {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.success {
+  color: #6c3483;
+}
+
+.error {
+  color: #c0392b;
+}
+
+  
